@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Leaflet Geolocation Lab</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-o9N1j7kPzU3Y1w3Z1nVnDap+0Xq0Z3A+Zk9gG6+Z2pU="
+crossorigin=""
+/>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="controls">
+<input type="text" id="search" placeholder="Search place">
+<button id="searchBtn">Search</button>
+
+<select id="iconSelect">
+<option value="home">Home</option>
+<option value="work">Work</option>
+<option value="favorite">Favorite</option>
+</select>
+
+<button id="addMarker">Add Marker</button>
+<button id="clearRoute">Clear Route</button>
+</div>
+
+<div id="map"></div>
+
+<script
+src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-o8f8Nqv5nH7YvLr8qzT0kE3v1nQ7fQZkzU0uX2xZ4mA="
+crossorigin=""
+></script>
+
+<script src="script.js"></script>
+</body>
+</html>
